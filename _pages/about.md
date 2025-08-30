@@ -7,4 +7,4 @@ redirect_from:
   - /about.html
 ---
 
-TODO
+I am a first-year PhD student at North Carolina State University advised by Dr. Thomas Price. 
