@@ -7,4 +7,4 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year PhD student at North Carolina State University advised by Dr. Thomas Price. 
+I am a first-year PhD student at North Carolina State University advised by [Dr. Thomas Price](http://go.ncsu.edu/twprice) as part of the HINTS Lab. I am currently researching the role of self-regulated learning (SRL) in computing education.
