@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: air
 title: "Research"
 permalink: /research/
 author_profile: true
